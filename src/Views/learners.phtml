@@ -1,0 +1,23 @@
+<?php foreach ($learners as $learner): ?>
+
+    <div class="learners">
+
+        <h2><a href="learner/<?= $learner->getId() ?>"><?= htmlspecialchars($learner->getPrenom()) ?></a></h2>
+        <p><?= htmlspecialchars($learner->getNom()) ?></p>
+        <p><?= htmlspecialchars($learner->getEmail()) ?></p>
+        <p>Promo: <?= htmlspecialchars($learner->getPromo()) ?></p>
+        
+        <p>Compétences: 
+            <?php 
+                $comp = $learner->getCompetences(); 
+                if (is_array($comp)) {
+                    echo htmlspecialchars(implode(', ', $comp));
+                } else {
+                    echo htmlspecialchars((string)$comp);
+                }
+            ?>
+        </p>
+
+    </div>
+    
+<?php endforeach; ?>

@@ -1,0 +1,25 @@
+
+<div class="learner">
+    
+        <h2><?= htmlspecialchars($learner->getPrenom()) ?></h2>
+        <p><?= htmlspecialchars($learner->getNom()) ?></p>
+        <p><?= htmlspecialchars($learner->getEmail()) ?></p>
+        <p>Promo: <?= htmlspecialchars($learner->getPromo()) ?></p>
+
+        <p>Compétences: 
+            <?php 
+                $comp = $learner->getCompetences(); 
+                if (is_array($comp)) {
+                    echo htmlspecialchars(implode(', ', $comp));
+                } else {
+                    echo htmlspecialchars((string)$comp);
+                }
+            ?>
+        </p>
+
+    <a href="/learner/modify/<?= (int)$learner->getId() ?>"> Modifier</a>
+    <button data-id="<?= (int)$learner->getId() ?>" class="delete-button">Supprimer</button>
+
+</div>
+
+    <script src="/js/script.js"></script>

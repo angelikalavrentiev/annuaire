@@ -1,0 +1,173 @@
+
+
+body {
+
+  background-color: #f9f9f9;
+
+  color: #333;
+
+  line-height: 1.6;
+
+  font-size: 16px;
+
+  padding: 20px;
+
+}
+
+h1, h2, h3 {
+
+  margin-bottom: 0.5em;
+
+  font-weight: 600;
+
+  color: #222;
+
+}
+
+
+a {
+
+  color: #0066cc;
+
+  text-decoration: none;
+
+}
+
+a:hover {
+
+  text-decoration: underline;
+
+}
+
+
+.learner {
+
+  background: #fff;
+
+  border: 1px solid #e0e0e0;
+
+  border-radius: 6px;
+
+  padding: 15px 20px;
+
+  margin-bottom: 15px;
+
+  transition: box-shadow 0.2s ease;
+
+}
+
+.learner:hover {
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+
+}
+
+
+button,
+
+.btn,
+
+input[type="submit"] {
+
+  background-color: #0066cc;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 4px;
+
+  padding: 0.5em;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+  transition: background-color 0.2s ease;
+
+}
+
+button:hover,
+
+.btn:hover,
+
+input[type="submit"]:hover {
+
+  background-color: #004c99;
+
+}
+
+.delete-button {
+
+  background-color: #cc0000;
+
+}
+
+
+.delete-button:hover {
+
+  background-color: #990000;
+
+}
+
+
+form {
+
+  background: #fff;
+
+  border: 1px solid #e0e0e0;
+
+  border-radius: 6px;
+
+  padding: 20px;
+
+  max-width: 500px;
+
+  margin: 20px auto;
+
+}
+
+form div {
+
+  margin-bottom: 15px;
+
+}
+
+label {
+
+  display: block;
+
+  margin-bottom: 5px;
+
+  font-weight: 500;
+
+}
+
+input[type="text"],
+
+input[type="email"],
+
+textarea {
+
+  width: 100%;
+
+  padding: 8px 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 4px;
+
+  font-size: 14px;
+
+}
+
+header, footer {
+
+  text-align: center;
+
+  padding: 15px 0;
+
+  color: #777;
+
+}
+ 

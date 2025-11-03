@@ -1,0 +1,8 @@
+RewriteEngine On
+
+RewriteRule ^learners$ index.php?route=learners [L]
+RewriteRule ^learner/([0-9]+)$ index.php?route=learner&id=$1 [L]
+
+RewriteRule ^learner/add$ index.php?route=learner/add [L]
+RewriteRule ^learner/modify/([0-9]+)$ index.php?route=learner/modify&id=$1 [L]
+RewriteRule ^learner/delete$ index.php?route=learner/delete [L]
